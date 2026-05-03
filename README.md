@@ -18,7 +18,7 @@ A high-end, modern, and aesthetically pleasing sweets website built with HTML, C
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/velvet-crumbs.git
+   git clone git@github.com:KhizarDoingProgramming/velvet-crumbs.git
    ```
 2. Navigate to the project folder:
    ```bash
